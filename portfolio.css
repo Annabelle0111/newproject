@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===================================================================header section styling========================================================================== */
+
+header {
+    display: flex;
+    height: 50px;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #fff;
+}
+
+input {
+    display: none;
+}
+
+label {
+    font-size: 25px;
+    display: none;
+}
+
+@media (max-width:700px) {
+
+    label {
+        font-size: large;
+        display: none;
+    }
+
+    nav {
+        display: none;
+    }
+
+    input:checked~nav {
+        display: block;
+    }
+}
+
+nav a {
+    color: brown;
+}
+
+nav ul {
+    text-decoration: none;
+}
+
+/* ===============================================================================section1 styles===================================================== */
+#section1 {
+    text-align: center;
+    height: 40vh;
+    margin-top: 20vh;
+}
+
+.web {
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.view {
+    border-radius: 25px;
+    color: #fff;
+    background-color: blue;
+    padding: 14px 30px;
+}
+
+/* ============================================================================section2 styles==================================================== */
+#about {
+    text-align: center;
+}
+
+.about h1 {
+    margin: 20px;
+}
+
+.about p {
+    padding: 10px;
+}
+
+/* ==============================================================================section3 styles=================================================== */
+#work {
+    text-align: center;
+    margin-top: 15vh;
+}
+
+.all {
+    color: blue;
+    margin-top: 35px;
+}
+
+.go {
+    border-radius: 25px;
+    background-color: #fff;
+    padding: 7px 25px;
+    box-shadow: 0 0 5px 0.5px gray;
+
+}
+
+.html {
+    border-radius: 25px;
+    background-color: #fff;
+    padding: 7px 25px;
+    box-shadow: 0 0 5px 0.5px gray;
+
+}
+
+.css {
+    border-radius: 25px;
+    background-color: #fff;
+    padding: 7px 25px;
+    box-shadow: 0 0 5px 0.5px gray;
+}
+
+.java {
+    border-radius: 25px;
+    background-color: #fff;
+    padding: 7px 25px;
+    width: 10%;
+    margin-left: 45%;
+    margin-top: 1vh;
+    box-shadow: 0 0 5px 0.5px gray;
+
+}
+
+.ul {
+    display: flex;
+    text-align: center;
+    margin-left: 37%;
+    gap: 50px;
+}
+
+.pro1 {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 5px 0.5px gray;
+    width: 25%;
+    margin-left: 38%;
+    height: 55vh;
+}
+
+.pro {
+    padding: 70px 50px;
+    background-color: lightblue;
+    border-radius: 3px;
+}
+
+.pro1 div {
+    text-align: left;
+    margin-left: 23px;
+    margin-top: 20px;
+}
+
+.basic {
+    margin: 20px 0px;
+}
+
+.clean {
+    margin-bottom: 17px;
+}
+
+.pro2 {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 5px 0.5px gray;
+    width: 25%;
+    margin-left: 38%;
+    height: 55vh;
+}
+
+.pro22 {
+    padding: 70px 50px;
+    background-color: lightpink;
+    border-radius: 3px;
+}
+
+.pro2 div {
+    text-align: left;
+    margin-left: 23px;
+    margin-top: 20px;
+}
+
+.grid {
+    margin: 20px 0px;
+}
+
+.project {
+    margin-bottom: 20px;
+}
+
+.eject {
+    padding: 70px 50px;
+    background-color: limegreen;
+    border-radius: 3px;
+}
+
+.pro4 {
+    padding: 70px 50px;
+    background-color: lightgreen;
+    border-radius: 3px;
+}
+
+.btn{
+    text-decoration: none;
+}
+
+/* =========================================================================================section4 styles================================================================= */
+#get {
+    text-align: center;
+    margin-top: 15vh;
+    height: 40vh;
+}
+
+.get h1 {
+    margin-bottom: 30px;
+}
+
+.get p {
+    margin-bottom: 30px;
+}
+
+.me {
+    border-radius: 20px;
+    background-color: blue;
+    color: #fff;
+    padding: 10px 100px;
+    width: 30%;
+    /* margin-bottom: 40px; */
+}
+
+.connect {
+    border-radius: 20px;
+    background-color: lightgrey;
+    color: black;
+    padding: 13px 60px;
+    width: 30%;
+    /* height: 5vh; */
+}
